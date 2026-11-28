@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <external-files-path name="scans" path="." />
+    <files-path name="scans_internal" path="." />
+    <cache-path name="exports" path="exports/" />
+</paths>
